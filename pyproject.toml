@@ -1,0 +1,12 @@
+[project]
+name = "long-crime"
+version = "0.1.0"
+description = "XMR hack-event and XMR-spike studies"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pyarrow",
+    "requests",
+]
